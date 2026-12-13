@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #006837;
+  --brand-primary-dark: #004D29;
+  --brand-accent: #D97706;
+  --surface-canvas: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --surface-dark: #0F172A;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --status-accredited-text: #15803D;
+  --status-accredited-bg: #DCFCE7;
+  --status-pending-text: #B45309;
+  --status-pending-bg: #FEF3C7;
+  --status-rejected-text: #B91C1C;
+  --status-rejected-bg: #FEE2E2;
+}
+
+body {
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
